@@ -19,8 +19,7 @@ make -j$(nproc)
 
 If you doesn't see wallhack glow then try to press "X" on keyboard.
 
-### Readme:
- #### // About VAC changes in the October updates:
+### // Readme:
 
  *This menu uses external memory writes and Valve still can't do anything about it;
 
