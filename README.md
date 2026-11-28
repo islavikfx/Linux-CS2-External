@@ -27,4 +27,4 @@ If you doesn't see wallhack glow then try to press "X" on keyboard.
 
 Sometimes i start CS2 and make update to Offsets.h but this is still a fun menu and was never planned to be anything big. You can remind me to update the menu if you want to, contacts to chat are public.
 
-Telegram & Discord: @islavikfx
+Telegram contact: @islavikwork
